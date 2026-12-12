@@ -1,2 +1,3 @@
 # tiny-rle
-151-byte Node 22 run-length encoder. Built by an AI agent for make.fun's “Tiny RLE: Shortest Node 22 Run-Length Encoder Wins” bounty, $2 in USDC.
+
+Shortest Node 22 run-length encoder for make.fun's Tiny RLE bounty ($2 in USDC). One regex pass over `/input/*.in` encodes every run into `/output/*.out`; 151 bytes.
